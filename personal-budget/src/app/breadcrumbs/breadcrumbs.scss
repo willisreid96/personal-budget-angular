@@ -1,0 +1,38 @@
+.breadcrumb {
+  background-color: #f8f9fa;
+  padding: 10px 40px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.breadcrumb ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb li {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.breadcrumb li + li:before {
+  content: "/";
+  padding: 0 8px;
+  color: #6c757d;
+}
+
+.breadcrumb a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb .current {
+  color: #495057;
+  font-weight: 500;
+}

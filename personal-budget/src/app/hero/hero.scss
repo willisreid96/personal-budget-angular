@@ -1,0 +1,31 @@
+.hero {
+  height: 450px;
+  background-color: #b4c6f0;
+  background-image: url('/assets/bg.png');
+  background-size: 400px;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  padding-top: 84px; /* Add padding to account for fixed navbar */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box; /* Include padding in height calculation */
+}
+
+.hero h1,
+.hero h2 {
+  margin: 0;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: 4.2em;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.hero h2 {
+  color: #4d5791;
+  font-size: 20px;
+}

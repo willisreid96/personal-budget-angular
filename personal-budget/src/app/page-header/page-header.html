@@ -1,0 +1,12 @@
+<section class="hero-wrap" *ngIf="!headerData().hideHeader">
+  <div class="hero">
+    <h1>
+      <a routerLink="/" class="title-link">{{ headerData().title }}</a>
+    </h1>
+    <div class="hero-image">
+      <img src="assets/bg.png" alt="Budget illustration" />
+    </div>
+
+    <p class="subtitle">{{ headerData().subtitle }}</p>
+  </div>
+</section>

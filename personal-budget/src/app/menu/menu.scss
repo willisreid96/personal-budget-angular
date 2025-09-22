@@ -1,0 +1,25 @@
+nav {
+  width: 100%;
+  background-color: #b4c6f0;
+  height: 44px;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+nav ul {
+  width: 960px;
+  margin: 0 auto;
+  padding: 0;
+  vertical-align: middle;
+}
+
+nav ul li {
+  display: inline-block;
+  padding-right: 65px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+}
